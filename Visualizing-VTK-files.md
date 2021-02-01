@@ -1,5 +1,3 @@
-### Visualizing VTK files
-
 VTK files can then be opened in, e.g., ParaView, where the following instructions apply:
 
 * Open the file in ParaView and execute the following steps in the Properties tab to the left.
