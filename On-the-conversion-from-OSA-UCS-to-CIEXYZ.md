@@ -1,3 +1,5 @@
+<figure>Hello!</figure>
+
 ## Nico Schlömer
 # On the conversion from OSA-UCS to CIEXYZ
 
