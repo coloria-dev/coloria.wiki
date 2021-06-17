@@ -160,10 +160,10 @@ and two cube roots. This approach is found to be about 15 times faster.*
 <pre lang="plotly">
 {
   "data": [{
-  x: [1, 2, 3, 4],
-  y: [16, 5, 11, 9],
-  type: 'scatter'
-  }]
+    "x": [1, 2, 3, 4],
+    "y": [16, 5, 11, 9],
+    "type": "scatter"
+    }]
 }
 </pre>
 </td>
