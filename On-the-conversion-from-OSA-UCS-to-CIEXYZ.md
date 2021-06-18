@@ -273,8 +273,8 @@ $`\sqrt[3]{R}`$ can take, namely that corresponding to $`X=Y=100`$, $`Z=0`$
 {
   "layout": {
     "width": 400, "height": 300, "margin": {"l": 30, "r": 30, "b": 30, "t": 30, "pad": 4},
-    "xaxis": {"type": "log"},
-    "yaxis": {"type": "log"}
+    "xaxis": {"type": "log", "title": {"text": "Size of the array"}},
+    "yaxis": {"type": "log", "title": {"text": "Runtime [s]"}}
   },
   "data": [
     {
