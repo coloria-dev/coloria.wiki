@@ -61,7 +61,7 @@ follows:
 
 * Compute RGB as
   ```math
-  \label{4}\tag{4}
+  \label{2}\tag{2}
   \begin{bmatrix}
     R\\
     G\\
@@ -119,7 +119,7 @@ L' = L \sqrt{2} + 14.3993.
 Equation $`\eqref{1}`$ gives the nonlinear relationship between $`L'`$ and $`Y_0`$ from
 which we will retrieve $`Y_0`$. First set $`t\coloneqq \sqrt[3]{Y_0}`$ and consider
 ```math
-\label{2}\tag{2}
+\label{4}\tag{4}
 0 = f(t) \coloneqq {\left(\frac{L'}{5.9} + \frac{2}{3} - t\right)}^3 - 0.042^3 (t^3 - 30).
 ```
 $`f`$ is a monotonically decreasing cubic polynomial (see figure \ref{fig:singularity}).
@@ -191,7 +191,7 @@ and two cube roots. This approach is found to be about 15 times faster.*
 </tr>
 <tr>
 <td>
-Graph of $<code>f(t)</code>$ $<code>\eqref{2}</code>$ for $<code>L'=25</code>$. Note that the root
+Graph of $<code>f(t)</code>$ $<code>\eqref{4}</code>$ for $<code>L'=25</code>$. Note that the root
 is not in the turning point, but close to it. This is because of the small second term
 in $<code>f</code>$.
 </td>
@@ -236,7 +236,7 @@ of which a root needs to be found is defined as follows.
 > ```
 > (Kobayasi, for instance, appends $`[1, 0, 0]`$ which corresponds to setting
 > $`w=\sqrt[3]{R}`$.) Then compute the tentative $`\tilde{X}`$, $`\tilde{Y}`$, $`\tilde{Z}`$
-> via $`\eqref{4}`$ and further get the corresponding tentative $`\tilde{Y}_0`$
+> via $`\eqref{2}`$ and further get the corresponding tentative $`\tilde{Y}_0`$
 > from $`\eqref{0}`$. Then $`\phi(w) = \tilde{Y}_0(w) - Y_0`$.
 
 If the difference between $`\tilde{Y}_0(w)`$ and $`Y_0`$ from $`\eqref{6}`$ is 0,
@@ -252,7 +252,7 @@ singularity.  Newton's method will hence find the correct (largest) root if the 
 guess $`w_0`$ is chosen larger than the root. Since $`w`$ corresponds to
 $`\sqrt[3]{R}`$, it is reasonable to chose $`w_0`$ to be the maximum possible value that
 $`\sqrt[3]{R}`$ can take, namely that corresponding to $`X=Y=100`$, $`Z=0`$
-(see $`\eqref{4}`$), $`w_0=\sqrt[3]{79.9 + 41.94}\approx 4.9575`$.
+(see $`\eqref{2}`$), $`w_0=\sqrt[3]{79.9 + 41.94}\approx 4.9575`$.
 
 > [Cao et al.](https://doi.org/10.1364/josaa.30.001508) found that the conversion to from $`Lgj`$ to $`XYZ`$ takes so
 > long that alternative methods need to be researched. They even find that the Newton
