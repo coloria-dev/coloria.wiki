@@ -50,7 +50,7 @@ follows:
 * Compute $`L'`$ and $`C`$ as
   ```math
   \begin{split}
-  \label{ly0}\tag{1}
+  \label{1}\tag{1}
   L' &= 5.9 \left(\sqrt[3]{Y_0} - \frac{2}{3} + 0.042 \sqrt[3]{Y_0 - 30}\right),\\
   C &= \frac{L'}{5.9 \left(\sqrt[3]{Y_0} - \frac{2}{3}\right)}.
   \end{split}
