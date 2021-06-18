@@ -3,10 +3,10 @@
 ## Nico Schlömer
 # On the conversion from OSA-UCS to CIEXYZ
 
-> This article revisits Kobayasi's and Yosiki's algorithm for conversion of OSA-UCS into
-> XYZ cooordinates. It corrects some mistakes on the involved functions and initial
-> guesses and shows that that hundreds of thousands of coordinates can be converted in
-> less than a second with full accuracy.
+**Abstract.** *This article revisits Kobayasi's and Yosiki's algorithm for conversion of OSA-UCS into
+XYZ cooordinates. It corrects some mistakes on the involved functions and initial
+guesses and shows that that hundreds of thousands of coordinates can be converted in
+less than a second with full accuracy.*
 
 In 1974, [MacAdam]({https://doi.org/10.1364/josa.64.001691) published the definition of the OSA-UCS color space that
 tries to adhere particularly well to experimentally measured color distances. It
