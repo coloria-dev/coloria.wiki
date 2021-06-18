@@ -60,6 +60,7 @@ follows:
 
 * Compute RGB as
   ```math
+  \label{4}\tag{4}
   \begin{bmatrix}
     R\\
     G\\
@@ -233,7 +234,7 @@ of which a root needs to be found is defined as follows.
 > ```
 > (Kobayasi, for instance, appends $`[1, 0, 0]`$ which corresponds to setting
 > $`w=\sqrt[3]{R}`$.) Then compute the tentative $`\tilde{X}`$, $`\tilde{Y}`$, $`\tilde{Z}`$
-> via \eqref{eq:m} and further get the corresponding tentative $`\tilde{Y}_0`$
+> via $`\eqref{4}`$ and further get the corresponding tentative $`\tilde{Y}_0`$
 > from \eqref{eq:KY0}. Then $`\phi(w) = \tilde{Y}_0(w) - Y_0`$.
 
 If the difference between $`\tilde{Y}_0(w)`$ and $`Y_0`$ from \eqref{eq:gather} is 0,
