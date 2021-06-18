@@ -1,5 +1,3 @@
-<figure>Hello!</figure>
-
 ## Nico Schlömer
 # On the conversion from OSA-UCS to CIEXYZ
 
@@ -328,15 +326,3 @@ Computation speed relative to the evaluation of the cubic root. For large arrays
 </td>
 </tr>
 </table>
-
-\begin{figure}
-  \centering
-  \hfill
-  \input{speed-absolute.tex}
-  \hfill
-  \input{speed-relative.tex}
-  \hfill
-  \caption{Computation speed for arrays of $Lgj$ values measured with
-  colorio \cite{colorio}.
-  }\label{fig:speed}
-\end{figure}
