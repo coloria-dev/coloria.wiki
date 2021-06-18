@@ -82,6 +82,7 @@ follows:
 
 * Compute $`a`$, $`b`$ as
   ```math
+  \label{3}\tag{3}
   \begin{bmatrix}
     a\\
     b
@@ -116,6 +117,7 @@ L' = L \sqrt{2} + 14.3993.
 Equation $`\eqref{1}`$ gives the nonlinear relationship between $`L'`$ and $`Y_0`$ from
 which we will retrieve $`Y_0`$. First set $`t\coloneqq \sqrt[3]{Y_0}`$ and consider
 ```math
+\label{2}\tag{2}
 0 = f(t) \coloneqq {\left(\frac{L'}{5.9} + \frac{2}{3} - t\right)}^3 - 0.042^3 (t^3 - 30).
 ```
 $`f`$ is a monotonically decreasing cubic polynomial (see figure \ref{fig:singularity}).
@@ -187,7 +189,7 @@ and two cube roots. This approach is found to be about 15 times faster.*
 </tr>
 <tr>
 <td>
-Graph of $<code>f(t)</code>$ \eqref{eq:f} for $<code>L'=25</code>$. Note that the root
+Graph of $<code>f(t)</code>$ $`\eqref{2}`$ for $<code>L'=25</code>$. Note that the root
 is not in the turning point, but close to it. This is because of the small second term
 in $<code>f</code>$.
 </td>
@@ -208,12 +210,12 @@ From here, one can compute
   a = \frac{g}{C},\quad
   b = \frac{j}{C}.
 ```
-With $`a`$ and $`b`$ at hand, it is now possible via equation \eqref{eq:ab} to pin down
+With $`a`$ and $`b`$ at hand, it is now possible via equation $`\eqref{3}`$ to pin down
 $`(\sqrt[3]{R}, \sqrt[3]{G}, \sqrt[3]{B})`$ to only one degree of freedom, $`w`$.
 The exact value of $`w`$ will be found by Newton iteration. The function $`\phi(w)`$
 of which a root needs to be found is defined as follows.
 
-> Append the matrix $`A`$ \eqref{eq:ab} with a row such that the new $`3\times3`$-matrix
+> Append the matrix $`A`$ $`\eqref{3}`$ with a row such that the new $`3\times3`$-matrix
 > $`\tilde{A}`$ is nonsingular and solve
 > ```math
 >   \begin{bmatrix}
