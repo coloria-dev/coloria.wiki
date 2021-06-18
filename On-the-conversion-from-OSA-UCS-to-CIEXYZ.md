@@ -42,6 +42,7 @@ follows:
   ```
 * Compute $`K`$ and $`Y_0`$ as
   ```math
+  \label{0}\tag{0}
   \begin{split}
     K &= 4.4934 x^2 + 4.3034 y^2 - 4.276 x y - 1.3744 x - 2.5643 y + 1.8103,\\
     Y_0 &= Y K.
@@ -190,7 +191,7 @@ and two cube roots. This approach is found to be about 15 times faster.*
 </tr>
 <tr>
 <td>
-Graph of $<code>f(t)</code>$ $`\eqref{2}`$ for $<code>L'=25</code>$. Note that the root
+Graph of $<code>f(t)</code>$ $<code>\eqref{2}</code>$ for $<code>L'=25</code>$. Note that the root
 is not in the turning point, but close to it. This is because of the small second term
 in $<code>f</code>$.
 </td>
@@ -235,7 +236,7 @@ of which a root needs to be found is defined as follows.
 > (Kobayasi, for instance, appends $`[1, 0, 0]`$ which corresponds to setting
 > $`w=\sqrt[3]{R}`$.) Then compute the tentative $`\tilde{X}`$, $`\tilde{Y}`$, $`\tilde{Z}`$
 > via $`\eqref{4}`$ and further get the corresponding tentative $`\tilde{Y}_0`$
-> from \eqref{eq:KY0}. Then $`\phi(w) = \tilde{Y}_0(w) - Y_0`$.
+> from $`\eqref{0}`$. Then $`\phi(w) = \tilde{Y}_0(w) - Y_0`$.
 
 If the difference between $`\tilde{Y}_0(w)`$ and $`Y_0`$ from \eqref{eq:gather} is 0,
 the correct $`w`$ has been found.  Kobayasi states the function $`\phi`$ is "monotone
@@ -250,7 +251,7 @@ singularity.  Newton's method will hence find the correct (largest) root if the 
 guess $`w_0`$ is chosen larger than the root. Since $`w`$ corresponds to
 $`\sqrt[3]{R}`$, it is reasonable to chose $`w_0`$ to be the maximum possible value that
 $`\sqrt[3]{R}`$ can take, namely that corresponding to $`X=Y=100`$, $`Z=0`$
-(see \eqref{eq:m}), $`w_0=\sqrt[3]{79.9 + 41.94}\approx 4.9575`$.
+(see $`\eqref{4}`$), $`w_0=\sqrt[3]{79.9 + 41.94}\approx 4.9575`$.
 
 > [Cao et al.](https://doi.org/10.1364/josaa.30.001508) found that the conversion to from $`Lgj`$ to $`XYZ`$ takes so
 > long that alternative methods need to be researched. They even find that the Newton
