@@ -156,16 +156,7 @@ containing $`0.042^3`$, is comparatively small. Indeed it typically only takes a
 and two cube roots. This approach is found to be about 15 times faster.*
 
 
-<figure>
-<pre>
-abc
-</pre>
-    <figcaption>Graph of $<code>f(t)</code>$ \eqref{eq:f} for $<code>L'=25</code>$. Note that the root
-is not in the turning point, but close to it. This is because of the small second term
-in $<code>f</code>$.</figcaption>
-</figure>
-
-<!--table>
+<table>
 <tr>
 <td>
 <pre lang="plotly">
@@ -208,7 +199,7 @@ $<code>Z=20</code>$. The singularity is at $<code>w\approx 0.59652046418</code>$
 that the function has three roots only the largest of which is of interest.
 </td>
 </tr>
-</table-->
+</table>
 
 
 From here, one can compute
@@ -280,10 +271,7 @@ $`\sqrt[3]{R}`$ can take, namely that corresponding to $`X=Y=100`$, $`Z=0`$
 <td>
 <pre lang="plotly">
 {
-  "layout": {"width": 400, "height": 300, "margin": {"l": 30, "r": 30, "b": 30, "t": 30, "pad": 4}, 
-  "yaxis": {
-    "range": [-100, 100]
-  }},
+  "layout": {"width": 400, "height": 300, "margin": {"l": 30, "r": 30, "b": 30, "t": 30, "pad": 4}}, 
   "data": [
     {
     "x": [1.0, 2.0, 4.0, 8.0, 16.0, 32.0, 64.0, 128.0, 256.0, 512.0, 1024.0, 2048.0, 4096.0, 8192.0, 16384.0, 32768.0, 65536.0, 131072.0, 262144.0, 524288.0, 1048576.0, 2097152.0, 4194304.0],
