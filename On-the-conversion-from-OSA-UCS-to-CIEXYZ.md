@@ -1,4 +1,4 @@
-This page is best viewed with the [xdoc](https://github.com/nschloe/xdoc) browser extension.
+[![xdoc](https://img.shields.io/badge/Rendered%20with-xdoc-f2eecb?style=flat-square)](https://github.com/nschloe/xdoc)
 
 ---
 
