@@ -147,7 +147,7 @@ Hence, it has exactly one root that can be found using the classical Cardano for
   }.
   ```
   Note that the expression in the square root, $`{\left(q/2\right)}^2 +
-  {\left(p/3\right)}^3`$ is always positive since, as argued above, $f$ has
+  {\left(p/3\right)}^3`$ is always positive since, as argued above, $`f`$ has
   exactly one root.
 
 **Remark.** *Kobayasi and Yosiki find the root of $`f`$ using Newton's method.  A good initial
