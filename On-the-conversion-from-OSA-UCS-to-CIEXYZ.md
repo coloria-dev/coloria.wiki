@@ -1,3 +1,7 @@
+This page is best viewed with the [xdoc](https://github.com/nschloe/xdoc) browser extension.
+
+---
+
 ## Nico Schlömer
 # On the conversion from OSA-UCS to CIEXYZ
 
