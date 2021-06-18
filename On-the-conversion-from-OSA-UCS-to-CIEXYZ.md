@@ -207,10 +207,11 @@ that the function has three roots only the largest of which is of interest.
 
 From here, one can compute
 ```math
-  Y_0 = t^3,\quad
-  C = \frac{L'}{5.9 \left(t - \frac{2}{3}\right)},\quad
-  a = \frac{g}{C},\quad
-  b = \frac{j}{C}.
+\label{6}\tag{6}
+Y_0 = t^3,\quad
+C = \frac{L'}{5.9 \left(t - \frac{2}{3}\right)},\quad
+a = \frac{g}{C},\quad
+b = \frac{j}{C}.
 ```
 With $`a`$ and $`b`$ at hand, it is now possible via equation $`\eqref{3}`$ to pin down
 $`(\sqrt[3]{R}, \sqrt[3]{G}, \sqrt[3]{B})`$ to only one degree of freedom, $`w`$.
@@ -238,7 +239,7 @@ of which a root needs to be found is defined as follows.
 > via $`\eqref{4}`$ and further get the corresponding tentative $`\tilde{Y}_0`$
 > from $`\eqref{0}`$. Then $`\phi(w) = \tilde{Y}_0(w) - Y_0`$.
 
-If the difference between $`\tilde{Y}_0(w)`$ and $`Y_0`$ from \eqref{eq:gather} is 0,
+If the difference between $`\tilde{Y}_0(w)`$ and $`Y_0`$ from $`\eqref{6}`$ is 0,
 the correct $`w`$ has been found.  Kobayasi states the function $`\phi`$ is "monotone
 increasing, convex downward, and smooth". Unfortunately, none of this is true (see
 figure \ref{fig:singularity}). In fact, the function has a singularity at $`w`$ chosen
