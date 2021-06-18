@@ -1,7 +1,5 @@
 [![xdoc](https://img.shields.io/badge/Rendered%20with-xdoc-f2eecb?style=flat-square)](https://github.com/nschloe/xdoc)
 
----
-
 ## Nico Schlömer
 # On the conversion from OSA-UCS to CIEXYZ
 
